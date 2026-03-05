@@ -1,0 +1,11 @@
+let n = Number(prompt("Son kiriting"));
+let sum = 0;
+let a = n % 10;
+let b = Math.floor(n / 10) % 10;
+let c = Math.floor(n / 100) % 10;
+let d = Math.floor(n / 1000);
+if (a % 2 == 1) sum += a;
+if (b % 2 == 1) sum += b;
+if (c % 2 == 1) sum += c;
+if (d % 2 == 1) sum += d;
+console.log(sum);
